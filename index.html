@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>汽车流通与售后服务行业情报周报｜2026-W25</title>
+  <script>
+    (function(){
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) document.documentElement.classList.add('dark');
+    })();
+  </script>
+  <style>
+    :root{
+      --bg:#f6f3ec; --panel:#fffaf0; --panel2:#ffffff; --text:#1f2933; --muted:#667085; --hair:#e8ddc8;
+      --ink:#111827; --brand:#b45309; --brand2:#dc2626; --blue:#1d4ed8; --green:#047857; --purple:#6d28d9;
+      --shadow:0 24px 80px rgba(58,42,20,.12); --radius:24px; --radius2:16px;
+      --code:#f4ead8; --chip:#fff4db; --danger:#fff1f2; --success:#ecfdf5; --warn:#fffbeb;
+    }
+    html.dark{
+      --bg:#0e1117; --panel:#151922; --panel2:#10141c; --text:#e8edf5; --muted:#9aa7b7; --hair:#263142;
+      --ink:#ffffff; --brand:#f59e0b; --brand2:#fb7185; --blue:#60a5fa; --green:#34d399; --purple:#a78bfa;
+      --shadow:0 24px 80px rgba(0,0,0,.35); --code:#1b2432; --chip:#2a2112; --danger:#2b151b; --success:#10231c; --warn:#2b2110;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Arial,sans-serif; background:
+      radial-gradient(circle at top left, rgba(245,158,11,.22), transparent 34rem),
+      radial-gradient(circle at top right, rgba(220,38,38,.13), transparent 30rem), var(--bg); color:var(--text); line-height:1.68;}
+    a{color:var(--blue); text-decoration:none; word-break:break-all} a:hover{text-decoration:underline}
+    .wrap{max-width:1180px; margin:0 auto; padding:28px 20px 80px}
+    .topbar{position:sticky; top:0; z-index:50; backdrop-filter:blur(16px); background:color-mix(in srgb,var(--bg) 82%,transparent); border-bottom:1px solid var(--hair)}
+    .topbar-inner{max-width:1180px; margin:0 auto; padding:10px 20px; display:flex; justify-content:space-between; align-items:center; gap:16px}
+    .brandline{display:flex; align-items:center; gap:10px; font-weight:800; color:var(--ink)}
+    .logo{width:34px;height:34px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand2)); box-shadow:0 10px 26px rgba(180,83,9,.25)}
+    .actions{display:flex; gap:10px; flex-wrap:wrap}
+    button,.btn{border:1px solid var(--hair); background:var(--panel); color:var(--text); padding:9px 12px; border-radius:999px; font-weight:700; cursor:pointer; box-shadow:0 8px 24px rgba(0,0,0,.05)}
+    .hero{padding:54px 0 34px; display:grid; grid-template-columns:1.35fr .65fr; gap:28px; align-items:stretch}
+    .hero-card{background:linear-gradient(145deg, color-mix(in srgb,var(--panel) 92%,var(--brand) 8%), var(--panel2)); border:1px solid var(--hair); border-radius:32px; padding:38px; box-shadow:var(--shadow); position:relative; overflow:hidden}
+    .hero-card:after{content:""; position:absolute; right:-120px; top:-120px; width:280px; height:280px; border-radius:50%; background:radial-gradient(circle, rgba(245,158,11,.25), transparent 65%)}
+    .kicker{color:var(--brand); font-size:14px; font-weight:900; letter-spacing:.12em; text-transform:uppercase}
+    h1{font-size:clamp(34px,5vw,64px); line-height:1.05; letter-spacing:-.05em; margin:14px 0 18px; color:var(--ink)}
+    .thesis{font-size:20px; font-weight:700; color:var(--ink); max-width:900px}
+    .meta{display:flex; flex-wrap:wrap; gap:10px; margin-top:24px}.pill{padding:7px 12px; border-radius:999px; background:var(--chip); border:1px solid var(--hair); color:var(--muted); font-weight:700; font-size:13px}
+    .scoreboard{display:grid; gap:14px}.metric{background:var(--panel); border:1px solid var(--hair); border-radius:22px; padding:20px; box-shadow:0 12px 35px rgba(0,0,0,.05)}
+    .metric b{display:block; font-size:34px; line-height:1; color:var(--ink); letter-spacing:-.04em}.metric span{color:var(--muted); font-weight:700; font-size:13px}
+    .layout{display:grid; grid-template-columns:280px 1fr; gap:26px; align-items:start}
+    nav{position:sticky; top:72px; background:var(--panel); border:1px solid var(--hair); border-radius:22px; padding:18px; box-shadow:0 16px 45px rgba(0,0,0,.06)}
+    nav h3{margin:0 0 10px; font-size:15px; color:var(--ink)} nav a{display:block; color:var(--muted); padding:8px 10px; border-radius:12px; font-weight:700; font-size:14px} nav a:hover{background:var(--chip); text-decoration:none; color:var(--ink)}
+    main{min-width:0}.section{background:var(--panel2); border:1px solid var(--hair); border-radius:var(--radius); padding:30px; margin-bottom:24px; box-shadow:0 16px 50px rgba(0,0,0,.05)}
+    h2{font-size:30px; line-height:1.18; letter-spacing:-.03em; color:var(--ink); margin:0 0 18px; display:flex; align-items:center; gap:12px} h2:before{content:""; width:10px; height:30px; border-radius:999px; background:linear-gradient(var(--brand),var(--brand2))}
+    h3{font-size:22px; margin:22px 0 12px; color:var(--ink); letter-spacing:-.02em}.lead{font-size:18px; color:var(--ink); font-weight:700}
+    .cards{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}.signal{border:1px solid var(--hair); border-radius:20px; padding:20px; background:linear-gradient(180deg,var(--panel),var(--panel2))}
+    .signal h3{margin-top:0}.tag{display:inline-flex; align-items:center; gap:6px; font-weight:900; font-size:12px; padding:5px 9px; border-radius:999px; margin-right:6px; border:1px solid var(--hair); background:var(--chip); color:var(--brand)}
+    .p0{background:var(--danger); color:var(--brand2)}.p1{background:var(--warn); color:var(--brand)}.p2{background:var(--success); color:var(--green)}
+    .label{font-weight:900; color:var(--ink)} ul{padding-left:1.2em} li{margin:6px 0}.grid3{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px}.mini{background:var(--panel); border:1px solid var(--hair); border-radius:18px; padding:18px}.mini h3{margin-top:0;font-size:18px}
+    .risk{border-left:5px solid var(--brand2)}.opp{border-left:5px solid var(--green)}.hypo{border-left:5px solid var(--purple)}
+    .quote{font-size:24px; line-height:1.45; color:var(--ink); padding:24px; border-radius:22px; background:linear-gradient(135deg,var(--chip),transparent); border:1px solid var(--hair); font-weight:800}
+    .source-list{font-size:14px}.footer{color:var(--muted); text-align:center; padding:28px}
+    @media(max-width:980px){.hero{grid-template-columns:1fr}.layout{grid-template-columns:1fr}nav{position:relative; top:auto}.cards,.grid3{grid-template-columns:1fr}.hero-card{padding:26px}}
+    @media print{.topbar,nav,.actions{display:none}.layout,.hero{display:block}.section,.hero-card{box-shadow:none; break-inside:avoid}body{background:white}.wrap{max-width:none}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="topbar-inner"><div class="brandline"><div class="logo"></div><span>ABU9 Auto Intelligence Weekly</span></div><div class="actions"><button id="themeToggle">切换主题</button><button onclick="window.print()">打印 / 导出 PDF</button></div></div></div>
+  <div class="wrap">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="kicker">2026-W25 · 汽车流通与售后服务行业情报周报</div>
+        <h1>从车间提效，到售后经营决策智能层</h1>
+        <p class="thesis">新车端继续承压，新能源渗透率快速抬升，经销商利润修复会更依赖售后、二手车、事故车、配件、续保和客户留存；Workshop 的产品价值应从“车间提效”升级为“售后经营决策与服务质量智能层”。</p>
+        <div class="meta"><span class="pill">生成日期：2026-06-15</span><span class="pill">服务对象：ABU9 / Workshop</span><span class="pill">来源：乘联分会、CADA、车质网、Syncron、CBT News 等</span></div>
+      </div>
+      <aside class="scoreboard">
+        <div class="metric"><b>-23%</b><span>6 月首周乘用车零售同比</span></div>
+        <div class="metric"><b>66.7%</b><span>新能源首周零售渗透率</span></div>
+        <div class="metric"><b>20 款</b><span>5 月降价车型数量</span></div>
+        <div class="metric"><b>P0 × 4</b><span>本周管理层最高优先级信号</span></div>
+      </aside>
+    </section>
+
+    <div class="layout">
+      <nav>
+        <h3>快速导航</h3>
+        <a href="#top-signals">Top 5 管理层信号</a>
+        <a href="#market">市场温度</a>
+        <a href="#competition">竞争动作</a>
+        <a href="#risk">风险雷达</a>
+        <a href="#opportunity">机会雷达</a>
+        <a href="#watchlist">下周 Watchlist</a>
+        <a href="#hypotheses">产品假设</a>
+        <a href="#sources">主要来源</a>
+      </nav>
+
+      <main>
+        <section class="section" id="top-signals">
+          <h2>Top 5 管理层信号</h2>
+          <div class="cards">
+            <article class="signal">
+              <span class="tag p0">P0</span><span class="tag">渠道压力</span>
+              <h3>1. 6 月首周新车零售同比下滑，渠道现金流和利润压力继续前置</h3>
+              <p><span class="label">发生了什么：</span>6 月 1-7 日，全国乘用车零售 22.8 万辆，同比下降 23%，较上月同期下降 11%；厂商批发 20.4 万辆，同比下降 25%。乘联分会提到，端午错位、高考前低迷、消费者观望和价格预期影响需求释放。</p>
+              <p><span class="label">业务影响：</span>新车客流弱，经销商会更依赖售后、续保、二手车置换、老客激活来补现金流。卖车不赚钱时，售后经营质量就是集团利润生命线。</p>
+              <p><span class="label">建议动作：</span>Workshop 不要只讲维修效率，要讲“低客流环境下怎么提升老客价值”：保养召回、事故车回厂、续保线索、置换线索、客户流失预警。</p>
+              <p><span class="label">证据：</span><a href="https://www.cpcaauto.com/newslist.php?types=csjd&id=4239">乘联分会《车市扫描(20260601-0607)》</a></p>
+            </article>
+            <article class="signal">
+              <span class="tag p0">P0</span><span class="tag">新能源售后</span>
+              <h3>2. 新能源零售渗透率首周达到 66.7%，售后收入结构加速换挡</h3>
+              <p><span class="label">发生了什么：</span>6 月 1-7 日，新能源乘用车零售 15.2 万辆，零售渗透率 66.7%，批发渗透率 67.2%。</p>
+              <p><span class="label">业务影响：</span>传统燃油车保养收入被削弱，门店售后利润要迁移到三电检测、轮胎底盘、空调热管理、钣喷、美容、保险事故、延保和客户运营。</p>
+              <p><span class="label">建议动作：</span>Workshop 应建立新能源售后专项能力：电池健康档案、三电检测、软件/车机体验工单、充电异常 SLA、事故车/校准闭环。</p>
+              <p><span class="label">证据：</span><a href="https://www.cpcaauto.com/newslist.php?types=csjd&id=4239">乘联分会《车市扫描(20260601-0607)》</a></p>
+            </article>
+            <article class="signal">
+              <span class="tag p0">P0</span><span class="tag">价格战 / 残值</span>
+              <h3>3. 价格战继续冲击新车毛利和二手车残值，经销商需要动态估值能力</h3>
+              <p><span class="label">发生了什么：</span>5 月降价车型 20 款，同比多 7 款；新能源降价车型平均降 2.1 万元/9.6%，燃油车平均降 2.5 万元/14.9%，豪华车促销达到 25.2%。</p>
+              <p><span class="label">业务影响：</span>价格战一方面压缩新车毛利，另一方面打击二手车残值，影响置换车收购、整备、零售报价和库存减值。经销商不能再靠经验估价。</p>
+              <p><span class="label">建议动作：</span>ABU9 可以把“新车价格变化—二手车估值—整备成本—售后履历—零售报价”做成集团级经营能力。</p>
+              <p><span class="label">证据：</span><a href="https://www.cpcaauto.com/newslist.php?types=csjd&id=4239">乘联分会《车市扫描(20260601-0607)》</a></p>
+            </article>
+            <article class="signal">
+              <span class="tag p0">P0</span><span class="tag">投诉 / 质量</span>
+              <h3>4. 售后投诉集中指向质保争议、拒保证据不足和批量质量风险</h3>
+              <p><span class="label">发生了什么：</span>车质网近期出现多条售后投诉，包括一汽大众探岳发动机故障灯质保争议、特斯拉 Model Y 座椅拒保、一汽大众 T-ROC 探歌轮速传感器故障、多车型轮胎开裂等。</p>
+              <p><span class="label">业务影响：</span>客户不是单纯抱怨“慢”，而是抱怨“没人给证据、没人担责、质保边界不清、同类故障反复出现”。这类问题容易放大成投诉、舆情、流失和赔付。</p>
+              <p><span class="label">建议动作：</span>Workshop 应支持“质保判责证据包”和“类召回风险聚类”：故障码、保养履历、图片、检测结论、零件号、批次、同类投诉、厂家政策一起进入工单决策。</p>
+              <p><span class="label">证据：</span><a href="https://m.12365auto.com/zlts/20260615/1688012.shtml">车质网投诉 1</a> · <a href="https://m.12365auto.com/zlts/20260615/1688016.shtml">投诉 2</a> · <a href="https://m.12365auto.com/zlts/20260615/1687999.shtml">投诉 3</a></p>
+            </article>
+          </div>
+          <article class="signal" style="margin-top:16px">
+            <span class="tag p1">P1</span><span class="tag">全球对标</span>
+            <h3>5. 全球售后数字化正在从工单系统转向配件、定价、合规和客户沟通的事实权威</h3>
+            <p><span class="label">发生了什么：</span>Nissan AMIEO 完成 180 个市场的 Syncron 配件定价系统改造；Kalmar 采用 Syncron 做全球配件计划和经销商库存管理；FeeSync 推动经销商费用结构统一管理；AI 被用于经销商 FTC 合规和客户沟通审计。</p>
+            <p><span class="label">业务影响：</span>国际上的售后数字化已经不只是“修得快”，而是“配件可得、价格统一、政策一致、客户沟通可审计、经销商执行可治理”。这与 Workshop 的 service-view 事实权威架构高度一致。</p>
+            <p><span class="label">建议动作：</span>ABU9 可把 Workshop 包装成“售后事实权威 + AI 经营助手”：统一工单、配件、价格、政策、客户沟通和审批证据。</p>
+          </article>
+        </section>
+
+        <section class="section" id="market">
+          <h2>市场温度</h2>
+          <div class="grid3">
+            <div class="mini"><h3>新车</h3><ul><li>6 月首周零售和批发同比下滑，经销商主动降低进货避免库存积压。</li><li>价格战未结束，深折扣集中在燃油车、豪华车和部分新能源车型。</li><li>新车越来越像获客入口，而不是稳定利润中心。</li></ul></div>
+            <div class="mini"><h3>二手车</h3><ul><li>2026 年 4 月二手车交易 167 万辆，环比 -6.7%，同比 -2%。</li><li>新能源二手车 4 月交易 14.3 万辆，同比增长 21.6%。</li><li>出口管理趋严，检测、整备、合规、PDI 和电子档案会成为新能力。</li></ul></div>
+            <div class="mini"><h3>售后</h3><ul><li>售后不再只是维修台次，而是利润修复、客户留存、续保、置换和残值入口。</li><li>近期投诉显示，质保争议、拒保证据不足、同类故障聚集是高风险点。</li><li>新能源售后要关注车辆可用性：能否行驶、能否充电、高压安全、是否需代步车。</li></ul></div>
+            <div class="mini"><h3>配件</h3><ul><li>全球 OEM 和设备厂商强化配件计划、定价和经销商库存管理。</li><li>缺件等待、配件价格、替代件、批次质量和库存周转直接影响体验和毛利。</li></ul></div>
+            <div class="mini"><h3>保险 / 延保</h3><ul><li>保险估损、事故车、质保/延保争议会越来越需要证据包。</li><li>售后系统应支持照片、诊断、维修手册、配件价格、工时标准、客户授权、保险沟通的完整留痕。</li></ul></div>
+            <div class="mini"><h3>管理层含义</h3><ul><li>经销商预算会流向改善利润表的能力。</li><li>“数字化升级”话术不够，要直接回答毛利、周转、投诉、返修和客户流失。</li></ul></div>
+          </div>
+        </section>
+
+        <section class="section" id="competition">
+          <h2>竞争动作</h2>
+          <div class="cards">
+            <div class="mini"><h3>主机厂</h3><p>新能源高渗透让主机厂更重视直营/代理、用户运营、售后政策和服务体验一致性。海外市场从买断贸易转向本地经销与服务网络建设，中国品牌出海会带来海外售后系统需求。</p></div>
+            <div class="mini"><h3>经销商集团</h3><p>行业从规模扩张转向经营质量，集团客户会更关注单店盈利、售后吸收率、二手车周转、库存减值和现金流。</p></div>
+            <div class="mini"><h3>独立售后</h3><p>独立售后继续靠便利、价格感知、供应链和平台流量争夺客户，但新能源诊断、复杂故障、ADAS/校准、质量一致性仍是短板。</p></div>
+            <div class="mini"><h3>配件平台</h3><p>配件平台的关键不只是供货，而是车型适配、价格、库存预测、区域仓配和账期管理。Workshop 如果能接入配件可得性和配件等待风险，会比单纯排程更有经营价值。</p></div>
+            <div class="mini"><h3>软件 / AI 厂商</h3><p>国际趋势显示，AI 不只是客服机器人，而是价格/费用/政策一致性、合规审计、客户沟通、配件计划、估损证据的流程控制工具。</p></div>
+          </div>
+        </section>
+
+        <section class="section" id="risk">
+          <h2>风险雷达</h2>
+          <div class="cards">
+            <div class="mini risk"><h3>新车毛利继续变薄</h3><p><span class="label">后果：</span>经销商把压力转嫁到售后，可能带来过度推荐、价格争议、客户不信任、投诉上升。</p><p><span class="label">应对：</span>服务推荐必须可解释、可授权、可审计。</p></div>
+            <div class="mini risk"><h3>新能源售后低频但高风险</h3><p><span class="label">后果：</span>车辆不可用、充电异常、高压安全、客户停驶损失，比普通等待更容易引发投诉。</p><p><span class="label">应对：</span>建立新能源可用性 SLA，而不是只看维修状态。</p></div>
+            <div class="mini risk"><h3>同类故障无法聚类</h3><p><span class="label">后果：</span>批量质量问题被当成单车自费维修，客户认为厂家和 4S 推责，投诉外溢。</p><p><span class="label">应对：</span>按车型、零件号、故障码、批次、投诉聚类，识别类召回风险。</p></div>
+            <div class="mini risk"><h3>二手车估值受新车降价冲击</h3><p><span class="label">后果：</span>高收低卖、库存减值、整备成本失控。</p><p><span class="label">应对：</span>建立动态估值和整备利润测算。</p></div>
+          </div>
+        </section>
+
+        <section class="section" id="opportunity">
+          <h2>机会雷达</h2>
+          <div class="quote">Workshop 不应只回答“车修到哪一步了”，而要回答“哪张工单正在损失钱、损失客户信任、制造返修或投诉风险”。</div>
+          <div class="cards" style="margin-top:16px">
+            <div class="mini opp"><h3>售后经营决策层</h3><ul><li>哪些工单正在造成经济损失？</li><li>哪些等待破坏了承诺？</li><li>哪些客户有投诉/流失风险？</li><li>哪些返修可以提前避免？</li><li>哪些动作能带来续保、延保、置换和二手车利润？</li></ul></div>
+            <div class="mini opp"><h3>质保/拒保/索赔证据包</h3><p>面向 4S 店和主机厂服务部门，自动沉淀故障码、保养记录、图片/视频、检测报告、质保条款、客户授权、厂家审批、沟通记录，直接降低投诉和责任争议。</p></div>
+            <div class="mini opp"><h3>配件等待和库存预测</h3><p>把预约、工单、车型故障、配件库存、在途件、替代件、供应商周期打通，提前识别缺件风险。这个比单纯“工位排程”更有价值。</p></div>
+            <div class="mini opp"><h3>新能源二手车检测与整备档案</h3><p>新能源二手车增长快，但客户不信任电池健康和维修历史。Workshop 可以把三电检测、维修履历、事故/钣喷、整备记录做成残值资产。</p></div>
+          </div>
+        </section>
+
+        <section class="section" id="watchlist">
+          <h2>下周 Watchlist</h2>
+          <ol>
+            <li>乘联分会 6 月第二周零售/批发数据：确认 6 月需求是否恢复。</li>
+            <li>CADA 库存预警指数：观察经销商库存风险是否继续高于荣枯线。</li>
+            <li>新能源二手车成交与残值：关注价格战是否继续冲击估值。</li>
+            <li>车质网投诉聚类：重点跟踪轮胎开裂、传感器故障、质保拒赔、新能源充电/断电。</li>
+            <li>途虎、天猫养车、京东养车等独立售后动作：看是否强化新能源售后和事故车。</li>
+            <li>全球售后软件商：Syncron、CCC、Cox、CDK、Tekion、Solera、Mitchell 等产品动作。</li>
+            <li>召回/服务行动：关注新能源、ADAS、传感器、制动/轮胎/转向等安全件。</li>
+          </ol>
+        </section>
+
+        <section class="section" id="hypotheses">
+          <h2>本周最高优先级的 3 个产品假设</h2>
+          <div class="grid3">
+            <div class="mini hypo"><h3>1. 售后风险工单引擎</h3><p>把工单按经济损失、承诺破坏、投诉概率、返修风险、资源占用打分。不是哪个工单“等得久”就红，而是哪个工单“正在损失钱和客户信任”才红。</p></div>
+            <div class="mini hypo"><h3>2. 质保/索赔/拒保证据包 Agent</h3><p>自动生成可解释证据链，支持 4S、主机厂、客户三方沟通。尤其适合发动机故障、传感器、座椅/内饰、轮胎、安全件、新能源三电。</p></div>
+            <div class="mini hypo"><h3>3. 配件可得性 + 车间排程 Copilot</h3><p>把配件、技师、工位、预约、客户承诺和维修风险统一排程。Workshop 的差异化不是“派工更快”，而是“减少缺件等待、返修、投诉和毛利损失”。</p></div>
+          </div>
+        </section>
+
+        <section class="section source-list" id="sources">
+          <h2>本周主要来源</h2>
+          <ul>
+            <li>乘联分会《车市扫描(20260601-0607)》：<a href="https://www.cpcaauto.com/newslist.php?types=csjd&id=4239">https://www.cpcaauto.com/newslist.php?types=csjd&id=4239</a></li>
+            <li>乘联分会《2026年5月份全国乘用车市场分析》：<a href="https://www.cpcaauto.com/newslist.php?types=csjd&id=4235">https://www.cpcaauto.com/newslist.php?types=csjd&id=4235</a></li>
+            <li>中国汽车流通协会：<a href="https://www.cada.cn/">https://www.cada.cn/</a></li>
+            <li>CADA 二手车出口政策转载：<a href="https://www.cada.cn/Trends/info_90_10383.html">https://www.cada.cn/Trends/info_90_10383.html</a></li>
+            <li>车质网投诉示例：<a href="https://m.12365auto.com/zlts/20260615/1688012.shtml">1688012</a> · <a href="https://m.12365auto.com/zlts/20260615/1688016.shtml">1688016</a> · <a href="https://m.12365auto.com/zlts/20260615/1687999.shtml">1687999</a></li>
+            <li>J.D. Power 中国汽车产品魅力指数研究：<a href="https://china.jdpower.com/zh-hans/press-releases/2026nianzhongguoqichechanpinmeilizhishuyanjiu">链接</a></li>
+            <li>Nissan / Syncron 配件定价新闻：<a href="https://www.globenewswire.com/news-release/2026/06/11/3310194/0/en/Nissan-AMIEO-Completes-180-Market-Pricing-Transformation-with-Syncron-Ahead-of-Schedule.html">链接</a></li>
+            <li>Kalmar / Syncron 配件计划新闻：<a href="https://www.globenewswire.com/news-release/2026/06/09/3308558/0/en/kalmar-partners-with-syncron-to-strengthen-parts-planning-and-advance-aftermarket-performance.html">链接</a></li>
+            <li>CBT News FeeSync：<a href="https://www.cbtnews.com/feesync-available-to-entire-auto-industry/">https://www.cbtnews.com/feesync-available-to-entire-auto-industry/</a></li>
+            <li>CBT News AI 合规：<a href="https://www.cbtnews.com/ai-is-now-the-front-line-of-ftc-compliance/">https://www.cbtnews.com/ai-is-now-the-front-line-of-ftc-compliance/</a></li>
+          </ul>
+        </section>
+      </main>
+    </div>
+    <div class="footer">Auto Intelligence Weekly · HTML artifact generated for ABU9 / Workshop · 2026-W25</div>
+  </div>
+  <script>
+    const btn=document.getElementById('themeToggle');
+    btn.addEventListener('click',()=>{document.documentElement.classList.toggle('dark'); localStorage.setItem('theme',document.documentElement.classList.contains('dark')?'dark':'light');});
+  </script>
+</body>
+</html>
